@@ -19,7 +19,7 @@ const About = () => {
             </div>
             <div className="flex mt-20 space-x-30">
                 <motion.div initial={{ y: -100, opacity: 0 }} whileInView={{ y: 0, opacity: 1 }} transition={{ duration: 0.5 }}>
-                    <Image className="rounded-3xl shadow-md min-w-100 h-150" src={"/jiw.png"} width={1000} height={1000} alt="pic" />
+                    <Image className="rounded-3xl shadow-md min-w-100 h-150" src={"/phrad.jpg"} width={1000} height={1000} alt="pic" />
                 </motion.div>
                 <div className="flex flex-col space-y-5">
                     <motion.p initial={{ y: -100, opacity: 0 }} whileInView={{ y: 0, opacity: 1 }} transition={{ duration: 0.5 }} className="text-shadow-md font-[700] text-lg text-black/70 leading-8">ผมเป็นนักเรียนชั้นมัธยมศึกษาปีที่ 6 จากจังหวัดสุราษฎร์ธานี มีความสนใจอย่างจริงจังในด้านเทคโนโลยีและการพัฒนาซอฟต์แวร์ โดยเฉพาะการสร้างเว็บแอปพลิเคชันทั้งในส่วน Front-end และ Back-end แม้ไม่ได้เรียนอยู่ในสายวิศวกรรมศาสตร์ แต่ผมได้ติดตามและศึกษาหลักสูตรของ CEDT จุฬาลงกรณ์มหาวิทยาลัยอย่างต่อเนื่อง เพื่อเสริมสร้างความรู้และพัฒนาทักษะให้สอดคล้องกับมาตรฐานสายงานจริง ปัจจุบันผมกำลังพัฒนาความสามารถผ่านการทำโปรเจกต์จริง เพื่อเตรียมความพร้อมในการศึกษาต่อในระดับมหาวิทยาลัยและก้าวสู่เส้นทางนักพัฒนาซอฟต์แวร์อย่างเต็มตัว</motion.p>
