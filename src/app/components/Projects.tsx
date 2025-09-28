@@ -4,7 +4,7 @@ import Image from "next/image"
 import Link from "next/link"
 
 const item = [
-  //{ img: "/todo.jpeg", href: "/todo", head: "TODO LIST", label: "โปรเจค Todo List ใช้ MySQL เก็บข้อมูลรายการที่ต้องทำ เช่น การเพิ่ม แก้ไข ลบ และแสดงสถานะของงาน." },
+  { img: "/todo.jpeg", href: "/todo", head: "TODO LIST", label: "โปรเจค Todo List ใช้ MySQL เก็บข้อมูลรายการที่ต้องทำ เช่น การเพิ่ม แก้ไข ลบ และแสดงสถานะของงาน." },
   { img: "/calculator.jpg", href: "/calculator", head: "CALCULATOR", label: "โปรเจค เครื่องคิดเลข คือเว็บที่ช่วยให้ผู้ใช้สามารถคำนวณผลลัพธ์ทางคณิตศาสตร์ เช่น การบวก ลบ คูณ หาร และแสดงผลลัพธ์ทันทีหลังจากการคำนวณ." },
   { img: "/three.jpg", href: "/three", head: "THREE", label: "โปรเจค Three.js คือเว็บที่ใช้สร้างและแสดงผลโมเดล 3D แบบโต้ตอบได้ผ่านเบราว์เซอร์ โดยใช้ไลบรารี Three.js เพื่อจัดการวัตถุ แสง และพื้นผิวในโลก 3 มิติ." },
 ]

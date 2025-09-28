@@ -125,7 +125,7 @@ const config = {
       "value": "prisma-client-js"
     },
     "output": {
-      "value": "d:\\Project\\folio\\prisma\\app\\generated\\prisma\\client",
+      "value": "C:\\Users\\ttrad\\OneDrive\\เดสก์ท็อป\\PORT\\Project\\folio\\prisma\\app\\generated\\prisma\\client",
       "fromEnvVar": null
     },
     "config": {
@@ -139,11 +139,11 @@ const config = {
       }
     ],
     "previewFeatures": [],
-    "sourceFilePath": "d:\\Project\\folio\\prisma\\schema.prisma",
+    "sourceFilePath": "C:\\Users\\ttrad\\OneDrive\\เดสก์ท็อป\\PORT\\Project\\folio\\prisma\\schema.prisma",
     "isCustomOutput": true
   },
   "relativeEnvPaths": {
-    "rootEnvPath": "../../../../../.env",
+    "rootEnvPath": null,
     "schemaEnvPath": "../../../../../.env"
   },
   "relativePath": "../../../..",
