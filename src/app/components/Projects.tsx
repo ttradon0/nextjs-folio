@@ -4,18 +4,18 @@ import Image from "next/image"
 import Link from "next/link"
 
 const item = [
-  { img: "/calculator.jpg", href: "/calculator", head: "CALCULATOR", label: "โปรเจค เครื่องคิดเลข คือเว็บที่ช่วยให้ผู้ใช้สามารถคำนวณผลลัพธ์ทางคณิตศาสตร์ เช่น การบวก ลบ คูณ หาร และแสดงผลลัพธ์ทันทีหลังจากการคำนวณ." },
-  { img: "/three.jpg", href: "/three", head: "THREE", label: "โปรเจค Three.js คือเว็บที่ใช้สร้างและแสดงผลโมเดล 3D แบบโต้ตอบได้ผ่านเบราว์เซอร์ โดยใช้ไลบรารี Three.js เพื่อจัดการวัตถุ แสง และพื้นผิวในโลก 3 มิติ." },
-  { img: "/tool1.png", href: "https://tt-dev.vercel.app/", head: "TTDEV", label: "ระบบจองห้องประชุมสำหรับมหาวิทยาลัยที่พัฒนาด้วย Next.js และ Supabase สำหรับผู้ใช้ทั่วไปและผู้ดูแลระบบ.", external: true },
-  { img: "/hamster-project.png", href: "https://hamster-project.vercel.app/", head: "HAMSTER PROJECT", label: "เกมหรือโปรเจกต์ Hamster ที่พัฒนาด้วย HTML, CSS และ JavaScript ในรูปแบบเว็บไซต์ที่เล่นได้บนเบราว์เซอร์.", external: true },
+  { img: "/calculator.jpg", href: "/calculator", head: "CALCULATOR", label: "เว็บเครื่องคิดเลขที่ออกแบบอินเทอร์เฟซเรียบง่าย รองรับการคำนวณพื้นฐานและแสดงผลลัพธ์ทันทีจากการใช้งาน." },
+  { img: "/three.jpg", href: "/three", head: "3D EXPERIENCE", label: "เว็บทดลองสร้างและแสดงผลโมเดล 3D แบบโต้ตอบด้วย Three.js เน้นการจัดการแสง วัตถุ และมุมมองในเบราว์เซอร์." },
+  { img: "/tool1.png", href: "https://tt-dev.vercel.app/", head: "TTDEV", label: "ระบบจองห้องประชุมมหาวิทยาลัย พัฒนาด้วย Next.js และ Supabase รองรับการจอง การจัดการห้อง และระบบผู้ดูแล.", external: true },
+  { img: "/hamster-project.png", href: "https://hamster-project.vercel.app/", head: "HAMSTER PROJECT", label: "เกมบนเว็บที่พัฒนาด้วย HTML, CSS และ JavaScript เน้นการโต้ตอบของผู้ใช้และการออกแบบภาพประกอบ.", external: true },
 ]
 
 const Projects = () => {
   return (
     <div id="projects" className="container mx-auto h-screen pt-20 space-y-20 px-50">
       <motion.div initial={{ y: -100, opacity: 0 }} whileInView={{ y: 0, opacity: 1 }} transition={{ duration: 0.5 }} className="flex justify-center items-center text-6xl font-[700] text-shadow-md/30 space-x-5">
-        <p>Lastest</p>
-        <p className="text-purple-700">Project</p>
+        <p>ผลงาน</p>
+        <p className="text-purple-700">ล่าสุด</p>
       </motion.div>
       <motion.div initial={{ y: -100, opacity: 0 }} whileInView={{ y: 0, opacity: 1 }} transition={{ duration: 0.5 }} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
         {item.map((item,index) => (

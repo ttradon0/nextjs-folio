@@ -1,19 +1,20 @@
 "use client"
 import { motion } from "framer-motion"
 import Image from "next/image"
+import Link from "next/link"
 
 const Hero = () => {
   return (
     <div className="container mx-auto py-50 px-20 space-y-7 relative">
       <div className="text-7xl font-[600] text-shadow-lg tracking-wider flex space-x-5">
-        <motion.p initial={{ x: -100, opacity: 0 }} whileInView={{ x: 0, opacity: 1 }}>Hey, l'm</motion.p>
+        <motion.p initial={{ x: -100, opacity: 0 }} whileInView={{ x: 0, opacity: 1 }}>สวัสดีครับ ผม</motion.p>
         <motion.p initial={{ x: 100, opacity: 0 }} whileInView={{ x: 0, opacity: 1 }} className="text-purple-800">TTRADON</motion.p>
         <motion.p initial={{ x: 100, opacity: 0 }} whileInView={{ x: 0, opacity: 1 }} className="animate-waving">👋</motion.p>
       </div>
-      <motion.p initial={{ y: -100, opacity: 0 }} whileInView={{ y: 0, opacity: 1 }} className="w-1/2 text-lg text-black/50 font-[600] text-shadow-sm">ผมเป็นนักพัฒนาเว็บแอปพลิเคชันระดับจูเนียร์ ที่มีความสนใจด้านเทคโนโลยีและการพัฒนาซอฟต์แวร์ ผมมีความตั้งใจที่จะเข้าศึกษาอยู่ที่คณะวิศวกรรมศาสตร์คอมพิวเตอร์ ปัจจุบันผมกำลังพัฒนาทักษะผ่านการทำโปรเจกต์ต่าง ๆ โดยเน้นที่เว็บแอปพลิเคชัน ทั้งในส่วนของด้าน front-end และ back-end</motion.p>
+      <motion.p initial={{ y: -100, opacity: 0 }} whileInView={{ y: 0, opacity: 1 }} className="w-1/2 text-lg text-black/50 font-[600] text-shadow-sm">ผมเป็นนิสิตวิศวกรรมคอมพิวเตอร์และเทคโนโลยีดิจิทัล (CEDT) จุฬาลงกรณ์มหาวิทยาลัย ปี 1 ที่สนใจพัฒนาเว็บไซต์และเว็บแอปพลิเคชัน มีประสบการณ์สร้างเว็บในด้าน Front-end, UX/UI และระบบจัดการข้อมูล และกำลังพัฒนาทักษะอย่างต่อเนื่องผ่านงานโปรเจกต์จริงเพื่อเตรียมพร้อมในการทำงานด้านเทคโนโลยี</motion.p>
       <motion.div initial={{ y: 100, opacity: 0 }} whileInView={{ y: 0, opacity: 1 }} className="space-x-5">
-        <button className="text-white bg-black border-2 border-black py-2 px-7 rounded-sm font-[700] relative before:absolute before:h-full before:w-0 before:top-1/2 before:left-1/2 before:-translate-y-1/2 before:-translate-x-1/2 before:bg-white hover:before:w-full before:duration-200 hover:text-black duration-100 before:-z-20 z-10">Learn more</button>
-        <button className="text-black border-2 border-black py-2 px-7 rounded-sm font-[700] relative before:absolute before:h-full before:w-0 before:top-1/2 before:left-1/2 before:-translate-y-1/2 before:-translate-x-1/2 before:bg-black hover:before:w-full before:duration-200 hover:text-white duration-100 before:-z-20 z-10">Get in contact</button>
+        <Link href={"#about"} className="text-white bg-black border-2 border-black py-2 px-7 rounded-sm font-[700] relative before:absolute before:h-full before:w-0 before:top-1/2 before:left-1/2 before:-translate-y-1/2 before:-translate-x-1/2 before:bg-white hover:before:w-full before:duration-200 hover:text-black duration-100 before:-z-20 z-10">ดูข้อมูลเพิ่มเติม</Link>
+        <Link href={"/contact"} className="text-black border-2 border-black py-2 px-7 rounded-sm font-[700] relative before:absolute before:h-full before:w-0 before:top-1/2 before:left-1/2 before:-translate-y-1/2 before:-translate-x-1/2 before:bg-black hover:before:w-full before:duration-200 hover:text-white duration-100 before:-z-20 z-10">ติดต่อผม</Link>
       </motion.div>
       <motion.div initial={{ x: 100, opacity: 0 }} whileInView={{ x: 0, opacity: 1 }} className="absolute right-10 top-2/5" drag>
         <Image src={"/tool1.png"} height={190} width={190} alt="." draggable="false" />
