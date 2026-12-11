@@ -22,8 +22,8 @@ const Hero = () => {
             ผมเป็นนิสิตวิศวกรรมคอมพิวเตอร์และเทคโนโลยีดิจิทัล (CEDT) จุฬาลงกรณ์มหาวิทยาลัย ปี 1 ที่สนใจพัฒนาเว็บแอปพลิเคชันที่ใช้งานง่าย สวยงาม และแก้ปัญหาได้จริง ผ่านงานโปรเจกต์และการเรียนรู้ต่อเนื่อง
           </motion.p>
           <motion.div initial={{ y: 30, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ duration:0.6, delay:0.24 }} className="flex flex-wrap gap-3">
-            <Link href="#projects" className="rounded-full bg-violet-700 px-6 py-3.5 font-bold text-white shadow-xl shadow-violet-200 transition hover:-translate-y-1 hover:bg-violet-800">ดูผลงาน</Link>
-            <Link href="#about" className="rounded-full border border-slate-200 bg-white px-6 py-3.5 font-bold text-slate-800 shadow-sm transition hover:-translate-y-1 hover:border-violet-200">รู้จักผลงานของผม</Link>
+            <Link href="#projects" className="rounded-full bg-violet-700 px-6 py-3.5 font-bold text-white shadow-xl shadow-violet-200 transition hover:-translate-y-1 hover:bg-violet-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-600 focus-visible:ring-offset-2">ดูผลงาน</Link>
+            <Link href="/contact" className="rounded-full border border-slate-200 bg-white px-6 py-3.5 font-bold text-slate-800 shadow-sm transition hover:-translate-y-1 hover:border-violet-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-600">ติดต่อผม</Link>
           </motion.div>
         </div>
         <motion.div initial={{ scale:0.94, opacity:0 }} animate={{ scale:1, opacity:1 }} transition={{ duration:0.7, delay:0.15 }} className="relative mx-auto w-full max-w-md">

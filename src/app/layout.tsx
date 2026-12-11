@@ -9,8 +9,8 @@ const localfonts = Noto_Sans_Thai({
 });
 
 export const metadata: Metadata = {
-  title: "POLIO — CEDT Portfolio",
-  description: "POLIO portfolio of TTRADON, a first-year CEDT student at Chulalongkorn University.",
+  title: "POLIO | TTRADON",
+  description: "Portfolio ของ TTRADON นักศึกษาปี 1 CEDT จุฬาลงกรณ์มหาวิทยาลัย ที่สนใจ Front-end, UX/UI และ Full-stack Development",
 };
 
 export default function RootLayout({
@@ -19,7 +19,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth">
+    <html lang="th" className="scroll-smooth">
       <body className={`${localfonts.className} antialiased`}>
         <QueryProvider>
           {children}

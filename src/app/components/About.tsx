@@ -34,15 +34,15 @@ const About = () => {
               ผมเริ่มต้นการพัฒนาจากการสร้างหน้าเว็บและทดลองกับเทคโนโลยีหลากหลายรูปแบบ ปัจจุบันกำลังศึกษาที่หลักสูตรวิศวกรรมคอมพิวเตอร์และเทคโนโลยีดิจิทัล จุฬาลงกรณ์มหาวิทยาลัย และพัฒนาทักษะผ่านโปรเจกต์จริงในด้าน Front-end, UX/UI และระบบจัดการข้อมูล โดยเน้นคุณภาพโค้ด ประสบการณ์ผู้ใช้ และการแก้ปัญหาอย่างเป็นระบบ
             </motion.p>
             <div className="grid gap-4 sm:grid-cols-3">
-              <div className="rounded-2xl border border-slate-200 p-5">
+              <div className="rounded-2xl border border-slate-200 p-5 transition hover:-translate-y-1 hover:border-violet-200">
                 <p className="text-sm font-bold text-slate-400">Education</p>
                 <p className="mt-2 font-extrabold text-slate-950">CEDT · Year 1</p>
               </div>
-              <div className="rounded-2xl border border-slate-200 p-5">
+              <div className="rounded-2xl border border-slate-200 p-5 transition hover:-translate-y-1 hover:border-violet-200">
                 <p className="text-sm font-bold text-slate-400">Focus</p>
                 <p className="mt-2 font-extrabold text-slate-950">Web Development</p>
               </div>
-              <div className="rounded-2xl border border-slate-200 p-5">
+              <div className="rounded-2xl border border-slate-200 p-5 transition hover:-translate-y-1 hover:border-violet-200">
                 <p className="text-sm font-bold text-slate-400">Goal</p>
                 <p className="mt-2 font-extrabold text-slate-950">Build & Improve</p>
               </div>
