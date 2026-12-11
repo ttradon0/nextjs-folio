@@ -9,8 +9,8 @@ const localfonts = Noto_Sans_Thai({
 });
 
 export const metadata: Metadata = {
-  title: "POLIO | TTRADON",
-  description: "Portfolio ของ TTRADON นักศึกษาปี 1 CEDT จุฬาลงกรณ์มหาวิทยาลัย ที่สนใจ Front-end, UX/UI และ Full-stack Development",
+  title: "POLIO",
+  description: "Portfolio ของ TTRADON นิสิตปี 1 CEDT จุฬาลงกรณ์มหาวิทยาลัย",
 };
 
 export default function RootLayout({
